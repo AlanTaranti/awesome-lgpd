@@ -17,6 +17,10 @@ Uma lista curada de recursos sobre a Lei Geral de Proteção de Dados Pessoais (
 - [Direitos na Rede](https://direitosnarede.org.br/) - Rede de entidades de organizações acadêmicas e da sociedade civil em defesa dos direitos digitais
 - [LAPIN - Laboratório de Políticas Públicas e Internet](https://lapin.org.br/) - Centro de pesquisa e ação voltado para os desafios sociais, éticos, e jurídicos que as tecnologias digitais trazem a uma sociedade global conectada
 
+## Ferramentas Open Source
+
+- [LGPD Sentinel AI](https://github.com/ldsjunior-ui/lgpd-sentinel-ai) - Ferramenta open source para auditorias automáticas de conformidade com a LGPD usando IA local (llama3.1). Gera mapeamento de dados, DPIA/RIPD e resposta a DSRs sem enviar dados para servidores externos. Apache 2.0
+
 ## Internacionais
 
 - [Global Privacy Enforcement](https://www.privacyenforcement.net) - Rede de reguladores de privacidade e proteção de dados cuja missão é melhorar a cooperação na aplicação das leis internacionais sobre o tema
